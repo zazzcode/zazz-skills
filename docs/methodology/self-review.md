@@ -32,12 +32,6 @@ changes use [Spec-Driven Development](./spec-driven-development.md): update affe
 specification sections in place, append an Implementation And Review Change Log entry,
 and re-verify affected evidence.
 
-## Graph-Assisted Review
-
-For large or high-risk diffs, `pr-review` may use `code-review-graph` as a context accelerator before the Standards and Spec axes inspect source. The graph helps identify changed symbols, likely blast radius, read-first files, and reviewability signals.
-
-Treat graph output as advisory. Stock risk scores, test-gap counts, affected-flow counts, and token-savings percentages are signals to investigate, not approval criteria. See [Code Review Graph in Zazz](../code-review-graph.md) for the methodology guidance and the planned Zazz-specific fork direction.
-
 ## Output
 
 Self-review should produce:

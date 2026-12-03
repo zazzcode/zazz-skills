@@ -33,7 +33,6 @@ The methodology is intentionally Git-native. Durable docs, code, review evidence
 - [Worktrunk cheat sheet](docs/wt-cheat-sheet.md)
 - [GH-stack guide](docs/using-gh-stack.md)
 - [Human-in-the-loop PR review strategy](docs/human-in-loop-pr-review-strategy.md)
-- [Code review graph guidance](docs/code-review-graph.md)
 - [Reference implementation: zazz-board](https://github.com/zazzcode/zazz-board)
 
 ## Workflow
@@ -306,6 +305,10 @@ rsync -avc --delete /path/to/zazz-skills/docs/ /path/to/consumer-repo/docs/
 ```
 
 ## Changelog
+
+### 2026-12-03 — Checkpoints and a lighter PR review
+
+`spec-driven` now defines checkpoints: each accepted spec change, passing slice, or dependency change is committed and pushed, and the run log gets a timed line after every commit, check, and finished scenario, so a stopped agent's progress survives in its branch. `pr-review` no longer loads `code-review-graph`; step 4 sizes the diff and groups changed files by area for the sub-agents instead. The graph utility file, `docs/code-review-graph.md`, and the graph references in the self-review and human-in-the-loop review docs are removed.
 
 ### 2026-08-01 — Portable skill metadata and lighter repository guidance
 
